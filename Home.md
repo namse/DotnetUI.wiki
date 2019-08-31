@@ -1,0 +1,26 @@
+- CSX
+  - jsx is `j`ava`s`cript `x`ml
+  - csx is `CS`harp `x`ml
+  - xml in csharp
+  - `const divElement = <Div id="my-div"/>;`
+    - compiled => `const divElement = Forest.CreateElement(typeof(Div), null, null)`
+  - Roslyn Compiler
+    - C# Compiler
+    - Just add some syntax
+      - xml syntax
+
+- Forest
+  - C# React
+  - Forest manage trees.
+    - Life cycle of tree nodes
+      - Mount
+
+- Forest Renderer
+  - Web
+    - wasm (Web Assembly)
+  - Unity
+  - Xamarin
+  - desktop
+  - anything...
+    - how anything?
+    - because Forest isn't platform dependency
